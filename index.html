@@ -116,13 +116,11 @@
       bottom: calc(28px + env(safe-area-inset-bottom));
       left: 50%;
       transform: translateX(-50%);
-      font-size: .62rem;
-      letter-spacing: .4em;
-      text-transform: uppercase;
       color: var(--muted);
-      padding-left: .4em;
+      line-height: 0;
       animation: breathe 3s ease-in-out infinite;
     }
+    .scroll-hint svg { width: 14px; height: 8px; display: block; }
 
     @keyframes breathe {
       0%, 100% { opacity: .35; transform: translate(-50%, 0); }
@@ -248,54 +246,79 @@
     <header class="hero">
       <span class="eyebrow reveal">Soirée du réveillon</span>
       <h1 class="reveal"><em>Le menu de</em>Noël</h1>
-      <p class="date reveal">Mercredi 24 décembre 2026</p>
+      <p class="date reveal">Jeudi 24 décembre 2026</p>
       <div class="rule reveal"></div>
-      <span class="scroll-hint">Défiler</span>
+      <span class="scroll-hint" aria-hidden="true">
+        <svg viewBox="0 0 22 12" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 1 L11 11 L21 1"/></svg>
+      </span>
     </header>
 
     <section class="course reveal">
       <span class="numeral">i.</span>
       <h2>Apéritif</h2>
-      <h3 class="dish">Bouchées d’hiver</h3>
-      <p class="desc">Gougères au comté, blinis &amp; saumon fumé, crème citronnée</p>
+      <h3 class="dish">Les Croquants du Réveillon</h3>
+      <p class="desc">Petits grignotages salés à partager</p>
+      <h3 class="dish">Blinis de la mer</h3>
+      <p class="desc">Avec leurs petites perles</p>
+      <h3 class="dish">Toasts chèvre &amp; miel</h3>
+      <p class="desc">Tout simplement</p>
+      <h3 class="dish">Le saucisson</h3>
+      <p class="desc">L’incontournable</p>
     </section>
 
     <section class="course reveal">
       <span class="numeral">ii.</span>
       <h2>Cocktail maison</h2>
-      <h3 class="dish">Le Sapin d’Or</h3>
-      <p class="desc">Champagne, liqueur de poire, sirop de romarin, zeste d’orange</p>
+      <h3 class="dish">L’Étoile Bleue</h3>
+      <p class="desc">Prosecco, fleur de sureau, curaçao bleu &amp; une touche de tonic</p>
     </section>
 
     <section class="course reveal">
       <span class="numeral">iii.</span>
-      <h2>Entrée</h2>
-      <h3 class="dish">Saint-Jacques snackées</h3>
-      <p class="desc">Velouté de panais, noisettes torréfiées, huile de truffe</p>
-      <p class="pairing">Accord <span>·</span> Chablis 1<sup>er</sup> cru</p>
+      <h2>Entrées</h2>
+      <h3 class="dish">Escargots de Bourgogne</h3>
+      <p class="desc">Gratinés au beurre d’ail &amp; persil</p>
+      <h3 class="dish">Saumon fumé</h3>
+      <p class="desc">Finement tranché, citron</p>
+      <h3 class="dish">Foie gras de Noël</h3>
+      <p class="desc">Bloc de foie gras &amp; son macaron, toast, pain d’épices &amp; confit de figue</p>
+      <h3 class="dish">Aumônière de Saint-Jacques</h3>
+      <p class="desc">Sauce au champagne &amp; champignons de Paris</p>
+      <p class="pairing">Accord <span>·</span> Vin blanc</p>
     </section>
 
     <section class="course reveal">
       <span class="numeral">iv.</span>
       <h2>Plat</h2>
-      <h3 class="dish">Filet de bœuf en croûte</h3>
-      <p class="desc">Duxelles de champignons, purée de céleri, jus corsé</p>
-      <p class="pairing">Accord <span>·</span> Saint-Émilion</p>
+      <h3 class="dish">Joue de bœuf au vin rouge</h3>
+      <p class="desc">Châtaignes, purée maison &amp; sirop de cassis</p>
+      <p class="pairing">Accord <span>·</span> Vin rouge</p>
     </section>
 
     <section class="course reveal">
       <span class="numeral">v.</span>
       <h2>Trou normand</h2>
-      <h3 class="dish">Pomme &amp; Calvados</h3>
-      <p class="desc">Sorbet pomme verte arrosé d’un trait de calvados</p>
+      <h3 class="dish">Citron &amp; Limoncello</h3>
+      <p class="desc">Sorbet citron arrosé d’un trait de limoncello</p>
     </section>
 
     <section class="course reveal">
       <span class="numeral">vi.</span>
-      <h2>Dessert</h2>
-      <h3 class="dish">Bûche chocolat noir</h3>
-      <p class="desc">Praliné noisette, cœur clémentine, grué de cacao</p>
-      <p class="pairing">Accord <span>·</span> Champagne rosé</p>
+      <h2>Fromages</h2>
+      <h3 class="dish">Plateau de fromages</h3>
+      <p class="desc">Une sélection de fromages affinés</p>
+    </section>
+
+    <section class="course reveal">
+      <span class="numeral">vii.</span>
+      <h2>Desserts</h2>
+      <h3 class="dish">Bûche glacée Vitrines de Noël</h3>
+      <p class="desc">Chocolat noir, vanille, brownie &amp; caramel au beurre salé</p>
+      <h3 class="dish">Bûche glacée Choco-craquant framboise</h3>
+      <p class="desc">Chocolat noir &amp; blanc, cœur framboise</p>
+      <h3 class="dish">Bûche glacée Cookie mania</h3>
+      <p class="desc">Cookies, pâte à cookie &amp; vanille</p>
+      <p class="pairing">Accord <span>·</span> Champagne</p>
     </section>
 
     <footer class="reveal">
